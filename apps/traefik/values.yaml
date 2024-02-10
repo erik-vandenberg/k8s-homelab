@@ -1,0 +1,7 @@
+service:
+  type: LoadBalancer
+ports:
+  web:
+    port: 8000
+  websecure:
+    port: 8443
