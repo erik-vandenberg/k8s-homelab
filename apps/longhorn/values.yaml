@@ -1,0 +1,5 @@
+defaultSettings:
+  defaultReplicaCount: 2
+  backupTarget: "nfs://nas.local:/backups/longhorn"
+persistence:
+  defaultClassReplicaCount: 2
