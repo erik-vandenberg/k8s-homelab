@@ -1,0 +1,7 @@
+replicaCount: 1
+serviceWeb:
+  type: ClusterIP
+serviceDns:
+  type: LoadBalancer
+persistentVolumeClaim:
+  enabled: true
